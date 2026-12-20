@@ -1,0 +1,13 @@
+# Ananya Derjew Zewudie — Vector
+
+Ananya Derjew Zewudie, known as Vector, is a student software builder from Motta, Ethiopia. He builds AI agents, trust infrastructure and Amharic-first software from his phone.
+
+Motto: "My power is built, not inherited." / "ኃይሌን የምሠራው እንጂ የምወርሰው አይደለም።"
+
+Projects: Fikad (AI-agent trust runtime, published on GitHub and npm), Doom (personal AI browser agent), Anu (Telegram AI assistant), Doom Keyboard (Amharic Android keyboard).
+
+Links:
+- Website: https://anani1213.github.io/
+- GitHub: https://github.com/Anani1213
+- LinkedIn: https://www.linkedin.com/in/ananya-derjew-a51333440/
+- Telegram: https://t.me/Anani1213
