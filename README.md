@@ -1,6 +1,6 @@
-# Ananya Derjew Zewudie — Vector
+# Ananya Derjew Zewudie
 
-Personal website of Ananya Derjew Zewudie (Vector), a student software builder from Motta, Ethiopia.
+Personal website of Ananya Derjew Zewudie, a student software builder from Motta, Ethiopia.
 
 **My power is built, not inherited.**
 **ኃይሌን የምሠራው እንጂ የምወርሰው አይደለም።**

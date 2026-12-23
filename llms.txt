@@ -1,6 +1,6 @@
-# Ananya Derjew Zewudie — Vector
+# Ananya Derjew Zewudie
 
-Ananya Derjew Zewudie, known as Vector, is a student software builder from Motta, Ethiopia. He builds AI agents, trust infrastructure and Amharic-first software from his phone.
+Ananya Derjew Zewudie is a student software builder from Motta, Ethiopia. He builds AI agents, trust infrastructure and Amharic-first software from his phone.
 
 Motto: "My power is built, not inherited." / "ኃይሌን የምሠራው እንጂ የምወርሰው አይደለም።"
 
